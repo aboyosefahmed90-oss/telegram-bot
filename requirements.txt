@@ -1,0 +1,5 @@
+python-telegram-bot
+reportlab
+arabic-reshaper
+python-bidi
+httpx
